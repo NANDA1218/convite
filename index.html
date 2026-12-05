@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Safari do Joaquim - 1 Aninho</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="balloon-container" id="balloons"></div>
+
+<header>
+  <ul class="nav-menu">
+    <li><a href="#inicio" class="nav-btn">Início</a></li>
+    <li><a href="#localizacao" class="nav-btn">Localização</a></li>
+    <li><a href="#confirmacao" class="nav-btn">Confirmar Presença</a></li>
+
+    <li>
+      <button id="music-btn" class="nav-btn">🎵 Música</button>
+    </li>
+
+    <li>
+      <button id="theme-toggle" class="nav-btn">🌙 Mudar Clima</button>
+    </li>
+  </ul>
+</header>
+
+<main>
+
+  <!-- CAPA DO CONVITE -->
+  <section id="inicio" class="hero">
+
+    <div class="hero-content">
+
+
+      <img
+        src="img/joaquim.jpg"
+        alt="Foto do Joaquim"
+        class="foto-joaquim"
+      >
+
+      <h1 class="titulo">Safari do Joaquim</h1>
+
+      <h2 class="idade">1 aninho! 🦁</h2>
+
+      <div class="decoracao">🌴 🐘 🦒 🌿</div>
+
+      <p class="subtitle">
+        Nosso pequeno explorador vai completar seu primeiro aninho!
+        Papai e mamãe estão preparando uma aventura muito especial
+        e querem compartilhar esse momento de alegria com você.
+      </p>
+
+      <p class="convite-destaque">
+        Venha celebrar esse dia cheio de amor, alegria e diversão!
+      </p>
+
+      <div class="data-capa">
+        <span>10 DE JANEIRO DE 2027</span>
+        <span>ÀS 16:00 HORAS</span>
+      </div>
+
+      <a href="#localizacao" class="gold-btn">
+        Ver detalhes da aventura
+      </a>
+
+    </div>
+
+  </section>
+
+
+  <!-- LOCALIZAÇÃO -->
+  <section id="localizacao" class="section">
+
+    <div class="glass-card">
+
+      <h2 class="section-title">🌿 Onde será nossa aventura?</h2>
+
+      <div class="decoracao">🦒 🌴 🐘</div>
+
+      <p class="endereco">
+        4ª Travessa Pereira Barreto, nº 80<br>
+        Passarinho - Recife / PE<br>
+        CEP: 52165-054<br>
+        Residencial Alameda dos Pássaros
+      </p>
+
+      <div class="informacoes-evento">
+
+        <p>📅 <strong>Data:</strong> 10/01/2027</p>
+
+        <p>⏰ <strong>Horário:</strong> 16:00h</p>
+
+      </div>
+
+      <div class="map-container">
+
+        <iframe
+          src="https://www.google.com/maps?q=4%C2%AA+Travessa+Pereira+Barreto,+80,+Passarinho,+Recife,+PE&output=embed"
+          width="100%"
+          height="280"
+          style="border:0"
+          loading="lazy"
+          allowfullscreen>
+        </iframe>
+
+      </div>
+
+      <a
+        href="https://www.google.com/maps/place/Residencial+Alameda+dos+P%C3%A1ssaros/@-7.9783851,-34.9261523,17z/data=!3m1!4b1!4m6!3m5!1s0x7ab17daf476a3d5:0x1d94bfbcef727edd!8m2!3d-7.9783904!4d-34.9235774!16s%2Fg%2F11l2y6cqxg?entry=ttu&g_ep=EgoyMDI2MTIwMS4wIKXMDSoASAFQAw%3D%3D"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="gold-btn">
+        📍 Abrir no Google Maps
+      </a>
+
+    </div>
+
+  </section>
+
+
+  <!-- CONFIRMAÇÃO DE PRESENÇA -->
+  <section id="confirmacao" class="section">
+
+    <div class="glass-card">
+
+      <h2 class="section-title">💚 Confirme sua presença</h2>
+
+      <div class="decoracao">🌿 🦁 🌿</div>
+
+      <p>
+        A mamãe Jaci está esperando por você!
+        Confirme sua presença e, se desejar,
+        deixe uma mensagem especial para o Joaquim.
+      </p>
+
+      <div class="message-box">
+
+        <form id="formMensagem">
+
+          <label for="nome">Seu nome:</label>
+
+          <input
+            type="text"
+            id="nome"
+            placeholder="Digite seu nome"
+            required
+          >
+
+          <label for="mensagem">Sua mensagem (opcional):</label>
+
+          <textarea
+            id="mensagem"
+            placeholder="Deixe um carinho para o Joaquim..."
+            rows="5">
+          </textarea>
+
+          <button type="submit" class="gold-btn whatsapp-confirm">
+            <span>💬</span> Confirmar pelo WhatsApp
+          </button>
+
+        </form>
+
+      </div>
+
+      <p class="assinatura">
+        Com carinho, mamãe Jaci! 💚
+      </p>
+
+    </div>
+
+  </section>
+
+</main>
+
+
+<!-- RODAPÉ -->
+<footer>
+
+  <div class="footer-decoracao">🌴 🐘 🦒 🦁 🌿</div>
+
+  <p class="footer-message">
+    Que a vida do nosso pequeno Joaquim seja uma linda aventura,
+    repleta de descobertas, sonhos, saúde e muito amor.
+  </p>
+
+  <p class="footer-assinatura">
+    Com amor, mamãe Jaci! 💚
+  </p>
+
+  <p class="footer-copy">
+    Safari do Joaquim • 1 aninho • 2027
+  </p>
+
+</footer>
+
+
+<!-- BOTÃO FLUTUANTE DO WHATSAPP -->
+<a
+  href="https://wa.me/5581987543952"
+  class="whatsapp-btn"
+  target="_blank"
+  rel="noopener noreferrer"
+  aria-label="Falar com a mamãe Jaci pelo WhatsApp">
+
+  <svg viewBox="0 0 32 32" aria-hidden="true">
+    <path fill="currentColor" d="M16 3C8.83 3 3 8.75 3 15.85c0 2.5.73 4.83 2 6.8L3 29l6.55-1.72A13.1 13.1 0 0 0 16 29c7.17 0 13-5.75 13-12.85S23.17 3 16 3zm0 23.8c-2.03 0-4.02-.55-5.75-1.6l-.4-.24-3.9 1.02 1.04-3.76-.26-.41a10.7 10.7 0 0 1-1.65-5.76C5.08 10.15 9.98 5.3 16 5.3s10.92 4.85 10.92 10.75S22.02 26.8 16 26.8zm6-8.05c-.33-.16-1.93-.95-2.23-1.06-.3-.11-.52-.16-.74.16-.22.33-.85 1.06-1.04 1.28-.19.22-.38.25-.71.08-.33-.16-1.39-.5-2.65-1.6-.98-.85-1.64-1.9-1.83-2.22-.19-.33-.02-.5.14-.66.15-.14.33-.38.49-.57.16-.19.22-.33.33-.55.11-.22.06-.41-.03-.57-.08-.16-.74-1.75-1.01-2.4-.27-.63-.54-.54-.74-.55h-.63c-.22 0-.57.08-.87.41-.3.33-1.15 1.12-1.15 2.72s1.18 3.16 1.34 3.38c.16.22 2.32 3.5 5.62 4.9.79.34 1.4.55 1.88.7.79.25 1.5.21 2.06.13.63-.1 1.93-.79 2.2-1.56.27-.76.27-1.42.19-1.56-.08-.14-.3-.22-.63-.38z"/>
+  </svg>
+
+</a>
+
+
+<!-- MÚSICA -->
+<audio id="musica" loop preload="none">
+  <source src="audio/musica.mp3" type="audio/mpeg">
+</audio>
+
+<script src="script.js"></script>
+
+</body>
+</html>
